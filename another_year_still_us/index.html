@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Another Year, Still Us ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FIREWORKS -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="music/our-song.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- PASSWORD PAGE -->
+    <section class="lock-screen" id="lockScreen">
+
+        <div class="stars">✦ · ✧ · ✦</div>
+
+        <div class="lock-icon">♡</div>
+
+        <p class="eyebrow">A LITTLE SURPRISE AWAITS</p>
+
+        <h1>
+            just for you,<br>
+            <em>ndott.</em>
+        </h1>
+
+        <p class="lock-copy">
+            a little something from me to you,
+            <br>with our memories and hopes for another year.
+        </p>
+
+        <div class="pin-dots" id="pinDots">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <p id="pinHint">enter the little secret code</p>
+
+        <div class="keypad">
+
+            <button data-key="1">1</button>
+            <button data-key="2">2</button>
+            <button data-key="3">3</button>
+
+            <button data-key="4">4</button>
+            <button data-key="5">5</button>
+            <button data-key="6">6</button>
+
+            <button data-key="7">7</button>
+            <button data-key="8">8</button>
+            <button data-key="9">9</button>
+
+            <button class="empty" disabled>✧</button>
+            <button data-key="0">0</button>
+            <button data-key="back">⌫</button>
+
+        </div>
+
+        <p class="lock-footer">
+            made with a little love ♡
+        </p>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainSite" class="hidden">
+
+        <!-- HERO / NEW YEAR GREETING -->
+        <section class="hero">
+
+            <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+            <div class="sparkle">✧</div>
+
+            <h1>
+                happy new year,<br>
+                <em>my favorite person.</em>
+            </h1>
+
+            <p>
+                another year, more memories to make,
+                <br>and hopefully, still you and me through it all.
+            </p>
+
+            <a href="#letter" class="scroll">
+                A LITTLE MESSAGE FOR YOU ↓
+            </a>
+
+        </section>
+
+
+        <!-- LETTER / WISH FOR US -->
+        <section class="letter-section" id="letter">
+
+            <div class="letter-card">
+
+                <p class="letter-top">
+                    ✧ A LITTLE WISH FOR US ✧
+                </p>
+
+                <h2>dear ndott,</h2>
+
+                <p>
+                    happy new yearrr! another year is here,
+                    and i'm really happy that i get to start it with you.
+                </p>
+
+                <p>
+                    i hope this year gives us more reasons to laugh,
+                    more places to go, more random little moments,
+                    and lots of memories that we'll get to keep.
+                </p>
+
+                <p>
+                    semoga kita bisa lewatin tahun ini dengan baik, ya.
+                    mungkin nanti nggak semuanya bakal berjalan sesuai
+                    yang kita mau, but i hope we keep trying to understand
+                    each other, listen to each other, and grow together.
+                </p>
+
+                <p>
+                    i don't know what the next years will look like,
+                    but i really hope we get to see them together.
+                    masih banyak hal yang pengen aku lakuin bareng kamu,
+                    and so many more memories i want us to make.
+                </p>
+
+                <p class="letter-ending">
+                    here's to 2027,
+                    <br>and hopefully, many more years of us.
+                </p>
+
+                <div class="signature">
+                    always wishing good things for us, ♡
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORIES / PHOTO GALLERY -->
+        <section class="memory-section" id="memories">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">A YEAR FULL OF LITTLE MOMENTS</p>
+
+                <h2>
+                    2026 looked like <em>us</em> ♡
+                </h2>
+
+                <p>
+                    a little look back at our year,
+                    <br>and all the moments we got to share.
+                </p>
+
+            </div>
+
+
+            <!-- FAIRY LIGHTS -->
+            <div class="fairy-lights">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <!-- POLAROID PHOTOS -->
+            <div class="photo-wall" id="photoWall"></div>
+
+
+            <p class="wall-note">
+                just some moments i never want to forget ♡
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="footer-star">✧</div>
+
+            <p>another year, still us.</p>
+
+            <span>see you in the next chapter, ndott ♡</span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- PHOTO POPUP -->
+    <div class="lightbox hidden" id="lightbox">
+
+        <button id="closeLightbox">×</button>
+
+        <img id="lightboxImage" src="" alt="Our memory">
+
+        <p id="lightboxCaption"></p>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
