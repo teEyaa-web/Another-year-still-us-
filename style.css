@@ -1,0 +1,596 @@
+
+/* =====================================
+   ANOTHER YEAR, STILL US ♡
+   BABY BLUE DREAM THEME
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --lavender: #dcdfff;
+    --blue: #b8dcfa;
+    --baby-blue: #d7edff;
+    --blue-dark: #527da8;
+    --white: #fbfdff;
+    --purple: #999bcf;
+    --text: #40536d;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(circle at 15% 10%, #d9edff, transparent 40%),
+        radial-gradient(circle at 85% 35%, #c5ddf7, transparent 40%),
+        radial-gradient(circle at 50% 90%, #e6e7ff, transparent 45%),
+        linear-gradient(145deg, #f4faff, #dcecff, #e8eaff);
+
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* PASSWORD PAGE */
+
+.lock-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+
+    background:
+        radial-gradient(circle at 20% 20%, #c8e5ff80, transparent 40%),
+        radial-gradient(circle at 80% 80%, #d8d8ff80, transparent 40%);
+}
+
+.stars {
+    color: #82acd4;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.lock-icon {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #b9d8f2;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    color: var(--blue-dark);
+    background: #ffffffa8;
+    margin-bottom: 20px;
+    box-shadow: 0 0 25px #b9dcf580;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #7798bd;
+    font-weight: 600;
+}
+
+.lock-screen h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 75px);
+    margin: 15px 0;
+    line-height: 1.1;
+    color: #496b91;
+}
+
+h1 em, h2 em {
+    color: var(--blue-dark);
+    font-weight: 400;
+}
+
+.lock-copy {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #7189a5;
+}
+
+.pin-dots {
+    display: flex;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.pin-dots span {
+    width: 12px;
+    height: 12px;
+    border: 1px solid #91b9df;
+    border-radius: 50%;
+    background: white;
+}
+
+.pin-dots span.filled {
+    background: #83b9e8;
+    box-shadow: 0 0 12px #9acdf4;
+}
+
+#pinHint {
+    font-size: 11px;
+    color: #8299b5;
+    margin: 15px 0;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 58px);
+    gap: 10px;
+}
+
+.keypad button {
+    height: 52px;
+    border: 1px solid #ffffff;
+    background: #f5faffd9;
+    border-radius: 16px;
+    color: #527294;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .2s;
+    box-shadow: 0 4px 12px #8db8df20;
+}
+
+.keypad button:hover {
+    background: #d5eaff;
+    transform: scale(1.04);
+}
+
+.keypad button:active {
+    transform: scale(.93);
+}
+
+.keypad .empty {
+    opacity: .4;
+}
+
+.lock-footer {
+    position: absolute;
+    bottom: 20px;
+    font-size: 10px;
+    color: #91a5bd;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 95vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+
+    background:
+        radial-gradient(circle at 50% 40%, #d8edff80, transparent 55%);
+}
+
+.sparkle {
+    font-size: 38px;
+    color: #85b6df;
+    margin: 20px 0;
+    animation: sparkle 3s infinite;
+}
+
+@keyframes sparkle {
+    50% {
+        opacity: .4;
+        transform: rotate(25deg) scale(.85);
+    }
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #4b7197;
+}
+
+.hero p {
+    color: #7189a5;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 35px;
+    color: #7899ba;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+
+/* MEMORY SECTION */
+
+.memory-section {
+    padding: 90px 5%;
+
+    background:
+        linear-gradient(
+            180deg,
+            #e4f2ff80,
+            #f5f8ff80
+        );
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    margin: 15px 0;
+    color: #52769b;
+}
+
+.section-heading p:last-child {
+    font-size: 12px;
+    color: #7c94af;
+}
+
+
+/* FAIRY LIGHTS */
+
+.fairy-lights {
+    max-width: 1050px;
+    margin: auto;
+    height: 35px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #9db9d5;
+}
+
+.fairy-lights span {
+    width: 9px;
+    height: 13px;
+    border-radius: 50%;
+    background: #fffde9;
+    box-shadow:
+        0 0 8px #fff,
+        0 0 15px #f8edc5,
+        0 0 25px #b8dfff;
+    animation: lightGlow 2s infinite alternate;
+}
+
+.fairy-lights span:nth-child(even) {
+    animation-delay: 1s;
+}
+
+@keyframes lightGlow {
+    from {
+        opacity: .5;
+        box-shadow: 0 0 5px #fff;
+    }
+
+    to {
+        opacity: 1;
+        box-shadow:
+            0 0 10px #fff,
+            0 0 20px #c5e4ff,
+            0 0 28px #dce4ff;
+    }
+}
+
+
+/* POLAROID WALL */
+
+.photo-wall {
+    max-width: 1080px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 55px 30px;
+    align-items: start;
+}
+
+.polaroid {
+    position: relative;
+    border: none;
+    background: #fbfdff;
+    padding: 11px 11px 35px;
+    border-radius: 2px;
+
+    box-shadow:
+        0 13px 28px #52799b20,
+        0 2px 5px #ffffff;
+
+    transform: rotate(var(--tilt));
+    cursor: pointer;
+    transition: .3s;
+    animation: sway 5s ease-in-out infinite;
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) translateY(-8px) scale(1.04);
+    box-shadow: 0 20px 35px #52799b35;
+    z-index: 3;
+}
+
+.polaroid::before {
+    content: "";
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    width: 1px;
+    height: 22px;
+    background: #9bb9d7;
+}
+
+.polaroid::after {
+    content: "";
+    position: absolute;
+    top: -26px;
+    left: calc(50% - 7px);
+    width: 14px;
+    height: 17px;
+    border-radius: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #a9c7e3,
+        #eaf5ff,
+        #9cb9d8
+    );
+
+    box-shadow: 0 2px 5px #52799b25;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    background: #e4f0fa;
+}
+
+.caption {
+    position: absolute;
+    bottom: 9px;
+    left: 8px;
+    right: 8px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 11px;
+    color: #6684a4;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+@keyframes sway {
+    0%, 100% {
+        rotate: -1deg;
+    }
+
+    50% {
+        rotate: 1deg;
+    }
+}
+
+.wall-note {
+    text-align: center;
+    color: #7895b3;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    margin-top: 40px;
+}
+
+
+/* LETTER SECTION */
+
+.letter-section {
+    padding: 90px 20px 110px;
+    display: flex;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at 50% 50%, #dceeff80, transparent 65%);
+}
+
+.letter-card {
+    max-width: 650px;
+    width: 100%;
+    padding: 55px;
+    background: #fafdffdc;
+    border: 1px solid white;
+
+    box-shadow:
+        0 18px 55px #789fc020,
+        0 3px 12px #ffffff;
+
+    position: relative;
+}
+
+.letter-card::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid #cbdff1;
+    pointer-events: none;
+}
+
+.letter-top {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #7f9fbe;
+    margin-bottom: 35px;
+}
+
+.letter-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #52769b;
+}
+
+.letter-card p {
+    font-size: 13px;
+    line-height: 2;
+    color: #6d8199;
+    margin-bottom: 15px;
+}
+
+.letter-card .letter-ending {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #668db4;
+    margin-top: 25px;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #6685a5;
+    margin-top: 30px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 45px 20px 65px;
+    color: #718ba7;
+
+    background:
+        linear-gradient(
+            180deg,
+            #e8f3ff,
+            #dcecff
+        );
+}
+
+.footer-star {
+    font-size: 25px;
+    color: #83b8e4;
+}
+
+footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 10px;
+    color: #52769b;
+}
+
+footer span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* PHOTO POPUP */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    background: #263d59ed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 75vh;
+    object-fit: contain;
+
+    border: 8px solid #fafdff;
+    box-shadow: 0 10px 40px #172b42;
+}
+
+.lightbox p {
+    color: white;
+    margin-top: 15px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+#closeLightbox {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+
+    .photo-wall {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 20px;
+    }
+
+    .polaroid img {
+        height: 160px;
+    }
+
+    .letter-card {
+        padding: 35px 25px;
+    }
+
+}
+
+@media (min-width: 761px) and (max-width: 980px) {
+
+    .photo-wall {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
